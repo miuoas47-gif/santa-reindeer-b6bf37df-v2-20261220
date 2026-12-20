@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df/miuoas47-gif/santa-reindeer-b6bf37df-v2-20261220/rank.svg)](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df)
 [![reward](https://make.fun/badge/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df/miuoas47-gif/santa-reindeer-b6bf37df-v2-20261220/reward.svg)](https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df)
 
-A pure-stdlib Python program that draws one 1024×1024 PNG: Rudolph fast asleep in harness on a snowy rooftop — plaid blanket, gift-box pillow, carrot dreams, a "5 MORE MINUTES" sign — while Santa stands over him, hands on hips. Every shape is drawn programmatically on a supersampled canvas and box-downsampled; no external assets, byte-identical output on every run. It writes `image.png` into `MAKEFUN_OUTPUT_DIR` (falling back to `/output`, then the current directory).
+A wordless 1024x1024 picture of Santa's reindeer caught napping on Christmas Eve: head on the toy sack, Santa hat slipped sideways, bell harness half on with the trace strap trailing loose in the snow, and the loaded sleigh waiting behind with its lantern still lit. Drawn by a pure Python standard-library program (its own tiny rasterizer and PNG encoder, no imaging packages) and byte-identical on every run.
 
 ## Run it
 
